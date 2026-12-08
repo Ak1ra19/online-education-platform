@@ -1,0 +1,76 @@
+ course_id |              title              |  price   |    level     
+-----------+---------------------------------+----------+--------------
+         1 | Python for Beginners            | 15000.00 | beginner
+         2 | Advanced Python & OOP           | 28000.00 | advanced
+         3 | SQL & Databases Fundamentals    | 18000.00 | beginner
+         4 | Web Development with JavaScript | 24000.00 | intermediate
+         5 | Machine Learning Basics         | 35000.00 | intermediate
+         6 | Data Analysis with Pandas       | 22000.00 | beginner
+         7 | Deep Learning with PyTorch      | 45000.00 | advanced
+         8 | UI/UX Design Essentials         | 20000.00 | beginner
+         9 | Figma for Product Designers     | 16000.00 | beginner
+        10 | Project Management (PMP Prep)   | 30000.00 | intermediate
+        11 | Startup Fundamentals            | 12000.00 | beginner
+        12 | English for IT Professionals    | 14000.00 | intermediate
+        13 | IELTS Preparation               | 26000.00 | advanced
+        14 | SMM & Content Marketing         | 17000.00 | beginner
+        15 | Google Ads & SEO                | 19000.00 | intermediate
+(15 rows)
+
+ first_name | last_name |  country   | registered_at 
+------------+-----------+------------+---------------
+ Ақбота     | Мұратов   | Kazakhstan | 2023-06-10
+ Салтанат   | Серіков   | Kazakhstan | 2023-06-26
+ Ақбота     | Мұратов   | Kazakhstan | 2023-06-30
+ Ержан      | Төлеген   | Kazakhstan | 2023-07-16
+ Лаура      | Нұрғалиев | Kazakhstan | 2023-07-22
+ Жанар      | Сәтбаев   | Kazakhstan | 2023-07-28
+ Ұлжан      | Ахметов   | Kyrgyzstan | 2023-08-05
+ Нұрсұлтан  | Төлеген   | Kazakhstan | 2023-08-14
+ Қайрат     | Есімов    | Kazakhstan | 2023-09-23
+ Мәдина     | Ахметов   | Russia     | 2023-10-05
+(10 rows)
+
+ instructor_id |     full_name     | specialization 
+---------------+-------------------+----------------
+             2 | Данияр Жұмабаев   | Data Science
+             7 | Анель Исмаилова   | Marketing
+             5 | Сәуле Нұрбекова   | Languages
+             4 | Ерлан Омаров      | Business
+             1 | Айгерім Сейітова  | Programming
+             6 | Бауыржан Тұрсынов | Programming
+             3 | Мадина Қасымова   | Design
+             8 | Тимур Әбдіқадыров | Data Science
+(8 rows)
+
+             title             |  price   
+-------------------------------+----------
+ Deep Learning with PyTorch    | 45000.00
+ Machine Learning Basics       | 35000.00
+ Project Management (PMP Prep) | 30000.00
+ Advanced Python & OOP         | 28000.00
+ Kotlin for Android (Draft)    | 27000.00
+(5 rows)
+
+ category_id | category_name |         description          
+-------------+---------------+------------------------------
+           1 | Programming   | Бағдарламалау курстары
+           2 | Data Science  | Деректер ғылымы және AI
+           3 | Design        | UI/UX және графикалық дизайн
+           4 | Business      | Бизнес және менеджмент
+           5 | Languages     | Шет тілдері
+           6 | Marketing     | Digital маркетинг
+(6 rows)
+
+    level     
+--------------
+ advanced
+ beginner
+ intermediate
+(3 rows)
+
+ total_minutes | total_hours 
+---------------+-------------
+          2046 |        34.1
+(1 row)
+

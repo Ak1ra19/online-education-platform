@@ -1,0 +1,148 @@
+              title              | enrolled | completed | completion_rate_pct 
+---------------------------------+----------+-----------+---------------------
+ Deep Learning with PyTorch      |        3 |         2 |                66.7
+ SMM & Content Marketing         |       10 |         6 |                60.0
+ Data Analysis with Pandas       |       11 |         5 |                45.5
+ Google Ads & SEO                |        7 |         3 |                42.9
+ SQL & Databases Fundamentals    |       18 |         7 |                38.9
+ Web Development with JavaScript |       14 |         5 |                35.7
+ English for IT Professionals    |        9 |         3 |                33.3
+ Figma for Product Designers     |        6 |         2 |                33.3
+ Python for Beginners            |       19 |         6 |                31.6
+ Machine Learning Basics         |       14 |         4 |                28.6
+ UI/UX Design Essentials         |        9 |         2 |                22.2
+ IELTS Preparation               |        5 |         1 |                20.0
+ Advanced Python & OOP           |       13 |         2 |                15.4
+ Project Management (PMP Prep)   |        7 |         1 |                14.3
+ Startup Fundamentals            |        5 |         0 |                 0.0
+(15 rows)
+
+ overall_completion_rate_pct 
+-----------------------------
+                        32.7
+(1 row)
+
+              title              | attempts | avg_score | pass_rate_pct 
+---------------------------------+----------+-----------+---------------
+ Project Management (PMP Prep)   |        8 |      84.8 |         100.0
+ Web Development with JavaScript |       21 |      79.4 |         100.0
+ SMM & Content Marketing         |       23 |      79.0 |          91.3
+ Figma for Product Designers     |        8 |      78.8 |         100.0
+ IELTS Preparation               |        7 |      78.1 |          85.7
+ Google Ads & SEO                |       11 |      78.0 |         100.0
+ Deep Learning with PyTorch      |        9 |      77.0 |          88.9
+ Advanced Python & OOP           |       21 |      76.5 |          95.2
+ SQL & Databases Fundamentals    |       33 |      75.9 |          87.9
+ Data Analysis with Pandas       |       19 |      75.5 |          94.7
+ Python for Beginners            |       38 |      74.0 |          86.8
+ Startup Fundamentals            |        5 |      74.0 |         100.0
+ Machine Learning Basics         |       24 |      73.5 |          83.3
+ English for IT Professionals    |       14 |      73.4 |         100.0
+ UI/UX Design Essentials         |       17 |      73.4 |          82.4
+(15 rows)
+
+    instructor     | courses_cnt | sales |  revenue  | revenue_rank 
+-------------------+-------------+-------+-----------+--------------
+ Данияр Жұмабаев   |           2 |    16 | 590000.00 |            1
+ Бауыржан Тұрсынов |           2 |    26 | 588000.00 |            2
+ Айгерім Сейітова  |           2 |    29 | 552000.00 |            3
+ Анель Исмаилова   |           2 |    17 | 303000.00 |            4
+ Ерлан Омаров      |           2 |    11 | 240000.00 |            5
+ Мадина Қасымова   |           2 |    12 | 228000.00 |            6
+ Тимур Әбдіқадыров |           1 |    10 | 220000.00 |            7
+ Сәуле Нұрбекова   |           2 |    11 | 190000.00 |            8
+(8 rows)
+
+    instructor     | avg_rating | reviews_cnt 
+-------------------+------------+-------------
+ Мадина Қасымова   |       5.00 |           2
+ Сәуле Нұрбекова   |       4.67 |           3
+ Тимур Әбдіқадыров |       4.50 |           4
+ Анель Исмаилова   |       4.50 |           6
+ Данияр Жұмабаев   |       4.25 |           4
+ Айгерім Сейітова  |       3.56 |           9
+ Бауыржан Тұрсынов |       3.50 |           4
+ Ерлан Омаров      |       3.00 |           1
+(8 rows)
+
+              title              |  revenue  | sales 
+---------------------------------+-----------+-------
+ Machine Learning Basics         | 455000.00 |    13
+ Advanced Python & OOP           | 336000.00 |    12
+ Web Development with JavaScript | 312000.00 |    13
+ SQL & Databases Fundamentals    | 252000.00 |    14
+ Python for Beginners            | 240000.00 |    16
+(5 rows)
+
+ category_name |  revenue   | revenue_share_pct 
+---------------+------------+-------------------
+ Programming   | 1140000.00 |              39.2
+ Data Science  |  810000.00 |              27.8
+ Marketing     |  303000.00 |              10.4
+ Business      |  240000.00 |               8.2
+ Design        |  228000.00 |               7.8
+ Languages     |  190000.00 |               6.5
+(6 rows)
+
+      student      |              title              | progress_pct 
+-------------------+---------------------------------+--------------
+ Нұрсұлтан Төлеген | Project Management (PMP Prep)   |           89
+ Әсем Оспанов      | Deep Learning with PyTorch      |           89
+ Арман Төлеген     | Python for Beginners            |           89
+ Арман Жақсыбеков  | Web Development with JavaScript |           89
+ Ильяс Төлеген     | Advanced Python & OOP           |           89
+ Алия Каримов      | Python for Beginners            |           89
+ Жанар Жақсыбеков  | Machine Learning Basics         |           89
+ Алия Сәтбаев      | Python for Beginners            |           89
+ Асқар Абдрахманов | Google Ads & SEO                |           89
+ Ақбота Мұратов    | SQL & Databases Fundamentals    |           78
+(10 rows)
+
+ certificate_number | enrollment_id 
+--------------------+---------------
+(0 rows)
+
+ refunded_cnt | refunded_pct | refunded_amount 
+--------------+--------------+-----------------
+           16 |         10.7 |       320000.00
+(1 row)
+
+              title              | dropped | dropout_rate_pct 
+---------------------------------+---------+------------------
+ Figma for Product Designers     |       4 |             66.7
+ IELTS Preparation               |       2 |             40.0
+ Google Ads & SEO                |       2 |             28.6
+ SQL & Databases Fundamentals    |       5 |             27.8
+ English for IT Professionals    |       2 |             22.2
+ Web Development with JavaScript |       3 |             21.4
+ Data Analysis with Pandas       |       2 |             18.2
+ Python for Beginners            |       3 |             15.8
+ Machine Learning Basics         |       2 |             14.3
+ Project Management (PMP Prep)   |       1 |             14.3
+ UI/UX Design Essentials         |       1 |             11.1
+ SMM & Content Marketing         |       1 |             10.0
+(12 rows)
+
+  month  | certificates_issued 
+---------+---------------------
+ 2024-02 |                   1
+ 2024-03 |                   1
+ 2024-04 |                   1
+ 2024-05 |                   2
+ 2024-06 |                   2
+ 2024-10 |                   1
+ 2024-11 |                   2
+ 2024-12 |                   1
+ 2025-01 |                   1
+ 2025-02 |                   3
+ 2025-03 |                   2
+ 2025-04 |                   3
+ 2025-05 |                   1
+ 2025-06 |                   5
+ 2025-07 |                   5
+ 2025-08 |                   6
+ 2025-09 |                   4
+ 2025-10 |                   5
+ 2025-11 |                   3
+(19 rows)
+

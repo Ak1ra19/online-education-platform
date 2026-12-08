@@ -1,0 +1,58 @@
+              title              |  price   | price_tier 
+---------------------------------+----------+------------
+ Startup Fundamentals            | 12000.00 | Арзан
+ English for IT Professionals    | 14000.00 | Арзан
+ Python for Beginners            | 15000.00 | Орташа
+ Figma for Product Designers     | 16000.00 | Орташа
+ SMM & Content Marketing         | 17000.00 | Орташа
+ SQL & Databases Fundamentals    | 18000.00 | Орташа
+ Google Ads & SEO                | 19000.00 | Орташа
+ UI/UX Design Essentials         | 20000.00 | Орташа
+ Data Analysis with Pandas       | 22000.00 | Орташа
+ Web Development with JavaScript | 24000.00 | Орташа
+ IELTS Preparation               | 26000.00 | Орташа
+ Kotlin for Android (Draft)      | 27000.00 | Орташа
+ Advanced Python & OOP           | 28000.00 | Орташа
+ Project Management (PMP Prep)   | 30000.00 | Қымбат
+ Machine Learning Basics         | 35000.00 | Қымбат
+ Deep Learning with PyTorch      | 45000.00 | Қымбат
+(16 rows)
+
+ attempt_id | score |   grade   
+------------+-------+-----------
+        167 |   100 | Excellent
+        144 |   100 | Excellent
+        166 |   100 | Excellent
+        137 |   100 | Excellent
+         29 |   100 | Excellent
+          7 |   100 | Excellent
+         15 |   100 | Excellent
+         47 |   100 | Excellent
+        114 |   100 | Excellent
+        195 |   100 | Excellent
+(10 rows)
+
+ course_id | completed | active | dropped 
+-----------+-----------+--------+---------
+         1 |         6 |     10 |       3
+         2 |         2 |     11 |       0
+         3 |         7 |      6 |       5
+         4 |         5 |      6 |       3
+         5 |         4 |      8 |       2
+         6 |         5 |      4 |       2
+         7 |         2 |      1 |       0
+         8 |         2 |      6 |       1
+         9 |         2 |      0 |       4
+        10 |         1 |      5 |       1
+        11 |         0 |      5 |       0
+        12 |         3 |      4 |       2
+        13 |         1 |      2 |       2
+        14 |         6 |      3 |       1
+        15 |         3 |      2 |       2
+(15 rows)
+
+  status   | count 
+-----------+-------
+ published |    16
+(1 row)
+

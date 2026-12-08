@@ -1,0 +1,157 @@
+              title              | category_name |    instructor     |  price   
+---------------------------------+---------------+-------------------+----------
+ Project Management (PMP Prep)   | Business      | Ерлан Омаров      | 30000.00
+ Startup Fundamentals            | Business      | Ерлан Омаров      | 12000.00
+ Data Analysis with Pandas       | Data Science  | Тимур Әбдіқадыров | 22000.00
+ Deep Learning with PyTorch      | Data Science  | Данияр Жұмабаев   | 45000.00
+ Machine Learning Basics         | Data Science  | Данияр Жұмабаев   | 35000.00
+ Figma for Product Designers     | Design        | Мадина Қасымова   | 16000.00
+ UI/UX Design Essentials         | Design        | Мадина Қасымова   | 20000.00
+ English for IT Professionals    | Languages     | Сәуле Нұрбекова   | 14000.00
+ IELTS Preparation               | Languages     | Сәуле Нұрбекова   | 26000.00
+ Google Ads & SEO                | Marketing     | Анель Исмаилова   | 19000.00
+ SMM & Content Marketing         | Marketing     | Анель Исмаилова   | 17000.00
+ Advanced Python & OOP           | Programming   | Бауыржан Тұрсынов | 28000.00
+ Kotlin for Android (Draft)      | Programming   | Айгерім Сейітова  | 27000.00
+ Python for Beginners            | Programming   | Айгерім Сейітова  | 15000.00
+ SQL & Databases Fundamentals    | Programming   | Бауыржан Тұрсынов | 18000.00
+ Web Development with JavaScript | Programming   | Айгерім Сейітова  | 24000.00
+(16 rows)
+
+      student       |              title              | enrolled_at |  status   
+--------------------+---------------------------------+-------------+-----------
+ Жанар Жақсыбеков   | Python for Beginners            | 2025-10-25  | active
+ Жанар Сәтбаев      | SMM & Content Marketing         | 2025-10-23  | active
+ Динара Ахметов     | UI/UX Design Essentials         | 2025-10-22  | active
+ Жанар Сәтбаев      | SQL & Databases Fundamentals    | 2025-10-22  | dropped
+ Алия Сәтбаев       | SQL & Databases Fundamentals    | 2025-10-21  | active
+ Динара Абдрахманов | Data Analysis with Pandas       | 2025-10-20  | active
+ Камила Есімов      | Python for Beginners            | 2025-10-16  | active
+ Мәдина Абдрахманов | Advanced Python & OOP           | 2025-10-11  | active
+ Алия Абдрахманов   | Data Analysis with Pandas       | 2025-10-09  | completed
+ Динара Ахметов     | Advanced Python & OOP           | 2025-10-09  | active
+ Мұрат Байжанов     | Advanced Python & OOP           | 2025-10-08  | active
+ Әсем Оспанов       | Machine Learning Basics         | 2025-10-08  | active
+ Лаура Жақсыбеков   | Web Development with JavaScript | 2025-10-04  | completed
+ Зарина Төлеген     | SMM & Content Marketing         | 2025-10-04  | dropped
+ Дәурен Сәтбаев     | IELTS Preparation               | 2025-10-04  | active
+(15 rows)
+
+        title         | module_no |    module_title     | lesson_no |         lesson_title          | duration_minutes 
+----------------------+-----------+---------------------+-----------+-------------------------------+------------------
+ Python for Beginners |         1 | Introduction        |         1 | Introduction: Lesson 1        |                8
+ Python for Beginners |         1 | Introduction        |         2 | Introduction: Lesson 2        |               15
+ Python for Beginners |         1 | Introduction        |         3 | Introduction: Lesson 3        |               12
+ Python for Beginners |         2 | Core Concepts       |         1 | Core Concepts: Lesson 1       |               20
+ Python for Beginners |         2 | Core Concepts       |         2 | Core Concepts: Lesson 2       |               12
+ Python for Beginners |         2 | Core Concepts       |         3 | Core Concepts: Lesson 3       |               20
+ Python for Beginners |         3 | Practice & Projects |         1 | Practice & Projects: Lesson 1 |               15
+ Python for Beginners |         3 | Practice & Projects |         2 | Practice & Projects: Lesson 2 |               15
+ Python for Beginners |         3 | Practice & Projects |         3 | Practice & Projects: Lesson 3 |               25
+(9 rows)
+
+ course_id |           title            | status 
+-----------+----------------------------+--------
+        16 | Kotlin for Android (Draft) | draft
+(1 row)
+
+ student_id | first_name | last_name 
+------------+------------+-----------
+(0 rows)
+
+ certificate_number |      student       |              title              | issued_at  
+--------------------+--------------------+---------------------------------+------------
+ CERT-2025-00020    | Алия Абдрахманов   | Data Analysis with Pandas       | 2025-11-15
+ CERT-2025-00017    | Дәурен Нұрғалиев   | English for IT Professionals    | 2025-11-11
+ CERT-2025-00037    | Динара Абдрахманов | SQL & Databases Fundamentals    | 2025-11-09
+ CERT-2025-00031    | Лаура Жақсыбеков   | Web Development with JavaScript | 2025-10-30
+ CERT-2025-00018    | Дәурен Нұрғалиев   | Data Analysis with Pandas       | 2025-10-22
+ CERT-2025-00011    | Арман Жақсыбеков   | Figma for Product Designers     | 2025-10-09
+ CERT-2025-00004    | Динара Каримов     | Google Ads & SEO                | 2025-10-09
+ CERT-2025-00007    | Назгүл Төлеген     | SQL & Databases Fundamentals    | 2025-10-08
+ CERT-2025-00014    | Рустем Сәтбаев     | SQL & Databases Fundamentals    | 2025-09-26
+ CERT-2025-00049    | Мұрат Төлеген      | SQL & Databases Fundamentals    | 2025-09-19
+ CERT-2025-00026    | Асқар Төлеген      | SMM & Content Marketing         | 2025-09-09
+ CERT-2025-00029    | Рустем Сәтбаев     | Google Ads & SEO                | 2025-09-05
+ CERT-2025-00046    | Аружан Темірбеков  | Machine Learning Basics         | 2025-08-31
+ CERT-2025-00025    | Асқар Төлеген      | Python for Beginners            | 2025-08-17
+ CERT-2025-00005    | Динара Каримов     | SQL & Databases Fundamentals    | 2025-08-16
+(15 rows)
+
+  last_name  |              title              |  amount  | payment_method |  status  
+-------------+---------------------------------+----------+----------------+----------
+ Жақсыбеков  | Python for Beginners            | 15000.00 | kaspi          | paid
+ Сәтбаев     | SMM & Content Marketing         | 17000.00 | kaspi          | paid
+ Ахметов     | UI/UX Design Essentials         | 20000.00 | paypal         | paid
+ Сәтбаев     | SQL & Databases Fundamentals    | 18000.00 | paypal         | refunded
+ Сәтбаев     | SQL & Databases Fundamentals    | 18000.00 | paypal         | paid
+ Абдрахманов | Data Analysis with Pandas       | 22000.00 | kaspi          | paid
+ Есімов      | Python for Beginners            | 15000.00 | card           | paid
+ Абдрахманов | Advanced Python & OOP           | 28000.00 | card           | paid
+ Абдрахманов | Data Analysis with Pandas       | 22000.00 | kaspi          | paid
+ Ахметов     | Advanced Python & OOP           | 28000.00 | paypal         | pending
+ Байжанов    | Advanced Python & OOP           | 28000.00 | paypal         | paid
+ Оспанов     | Machine Learning Basics         | 35000.00 | kaspi          | paid
+ Жақсыбеков  | Web Development with JavaScript | 24000.00 | kaspi          | paid
+ Төлеген     | SMM & Content Marketing         | 17000.00 | kaspi          | paid
+ Сәтбаев     | IELTS Preparation               | 26000.00 | card           | paid
+(15 rows)
+
+              title              |  last_name  | rating |       comment       
+---------------------------------+-------------+--------+---------------------
+ Advanced Python & OOP           | Төлеген     |      5 | Керемет курс!
+ Data Analysis with Pandas       | Абдрахманов |      5 | Керемет курс!
+ Data Analysis with Pandas       | Сәтбаев     |      5 | Керемет курс!
+ Deep Learning with PyTorch      | Ахметов     |      5 | Керемет курс!
+ English for IT Professionals    | Нұрғалиев   |      5 | Керемет курс!
+ Figma for Product Designers     | Оспанов     |      5 | Керемет курс!
+ Google Ads & SEO                | Каримов     |      5 | Керемет курс!
+ IELTS Preparation               | Төлеген     |      5 | Керемет курс!
+ Python for Beginners            | Оспанов     |      5 | Керемет курс!
+ SMM & Content Marketing         | Төлеген     |      5 | Керемет курс!
+ SMM & Content Marketing         | Сәтбаев     |      5 | Керемет курс!
+ UI/UX Design Essentials         | Каримов     |      5 | Керемет курс!
+ Web Development with JavaScript | Нұрғалиев   |      5 | Керемет курс!
+ Data Analysis with Pandas       | Сәтбаев     |      4 | Өте жақсы, ұсынамын
+ Data Analysis with Pandas       | Нұрғалиев   |      4 | Өте жақсы, ұсынамын
+(15 rows)
+
+              title              |  promo_code   | discount_percent | discounted_price 
+---------------------------------+---------------+------------------+------------------
+ Python for Beginners            | NEWYEAR20     |               20 |            12000
+ Advanced Python & OOP           |               |                  |                 
+ SQL & Databases Fundamentals    | BACK2SCHOOL   |               25 |            13500
+ Web Development with JavaScript |               |                  |                 
+ Machine Learning Basics         | SPRING15      |               15 |            29750
+ Data Analysis with Pandas       |               |                  |                 
+ Deep Learning with PyTorch      |               |                  |                 
+ UI/UX Design Essentials         | SUMMER10      |               10 |            18000
+ Figma for Product Designers     |               |                  |                 
+ Project Management (PMP Prep)   | BLACKFRIDAY30 |               30 |            21000
+ Startup Fundamentals            |               |                  |                 
+ English for IT Professionals    | WINTER20      |               20 |            11200
+ IELTS Preparation               |               |                  |                 
+ SMM & Content Marketing         |               |                  |                 
+ Google Ads & SEO                |               |                  |                 
+ Kotlin for Android (Draft)      |               |                  |                 
+(16 rows)
+
+  last_name  |        quiz_title         | score | is_passed 
+-------------+---------------------------+-------+-----------
+ Ахметов     | Quiz: Introduction        |    49 | f
+ Есімов      | Quiz: Core Concepts       |    64 | t
+ Ахметов     | Quiz: Core Concepts       |    66 | t
+ Ахметов     | Quiz: Core Concepts       |    80 | t
+ Байжанов    | Quiz: Introduction        |    82 | t
+ Оспанов     | Quiz: Introduction        |    87 | t
+ Есімов      | Quiz: Core Concepts       |    64 | t
+ Абдрахманов | Quiz: Introduction        |    79 | t
+ Абдрахманов | Quiz: Practice & Projects |    67 | t
+ Абдрахманов | Quiz: Core Concepts       |    72 | t
+ Оспанов     | Quiz: Introduction        |    54 | f
+ Жақсыбеков  | Quiz: Introduction        |    76 | t
+ Абдрахманов | Quiz: Core Concepts       |    62 | t
+ Есімов      | Quiz: Introduction        |    94 | t
+ Абдрахманов | Quiz: Introduction        |    78 | t
+(15 rows)
+

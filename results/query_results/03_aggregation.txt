@@ -1,0 +1,142 @@
+ students | courses | enrollments | certificates 
+----------+---------+-------------+--------------
+       60 |      16 |         150 |           49
+(1 row)
+
+ category_name | courses_cnt | avg_price 
+---------------+-------------+-----------
+ Programming   |           5 |     22400
+ Data Science  |           3 |     34000
+ Marketing     |           2 |     18000
+ Design        |           2 |     18000
+ Business      |           2 |     21000
+ Languages     |           2 |     20000
+(6 rows)
+
+              title              | enrolled 
+---------------------------------+----------
+ Python for Beginners            |       19
+ SQL & Databases Fundamentals    |       18
+ Web Development with JavaScript |       14
+ Machine Learning Basics         |       14
+ Advanced Python & OOP           |       13
+ Data Analysis with Pandas       |       11
+ SMM & Content Marketing         |       10
+ UI/UX Design Essentials         |        9
+ English for IT Professionals    |        9
+ Google Ads & SEO                |        7
+ Project Management (PMP Prep)   |        7
+ Figma for Product Designers     |        6
+ Startup Fundamentals            |        5
+ IELTS Preparation               |        5
+ Deep Learning with PyTorch      |        3
+ Kotlin for Android (Draft)      |        0
+(16 rows)
+
+  status   | cnt | pct  
+-----------+-----+------
+ active    |  73 | 48.7
+ completed |  49 | 32.7
+ dropped   |  28 | 18.7
+(3 rows)
+
+ payment_method | payments_cnt |  revenue   
+----------------+--------------+------------
+ card           |           55 | 1270000.00
+ kaspi          |           49 | 1058000.00
+ paypal         |           28 |  583000.00
+(3 rows)
+
+  month  |  revenue  
+---------+-----------
+ 2024-01 |  62000.00
+ 2024-02 |  88000.00
+ 2024-03 |  48000.00
+ 2024-04 |  28000.00
+ 2024-05 | 181000.00
+ 2024-06 |  20000.00
+ 2024-07 | 113000.00
+ 2024-08 | 110000.00
+ 2024-09 | 193000.00
+ 2024-10 |  52000.00
+ 2024-11 | 131000.00
+ 2024-12 | 143000.00
+ 2025-01 |  93000.00
+ 2025-02 |  94000.00
+ 2025-03 | 101000.00
+ 2025-04 |  91000.00
+ 2025-05 | 267000.00
+ 2025-06 | 271000.00
+ 2025-07 | 218000.00
+ 2025-08 | 134000.00
+ 2025-09 | 186000.00
+ 2025-10 | 287000.00
+(22 rows)
+
+              title              | avg_rating | reviews_cnt 
+---------------------------------+------------+-------------
+ SMM & Content Marketing         |       4.67 |           3
+ Data Analysis with Pandas       |       4.50 |           4
+ English for IT Professionals    |       4.50 |           2
+ Google Ads & SEO                |       4.33 |           3
+ Machine Learning Basics         |       4.00 |           3
+ Python for Beginners            |       3.75 |           4
+ Web Development with JavaScript |       3.40 |           5
+ SQL & Databases Fundamentals    |       3.00 |           3
+(8 rows)
+
+ quiz_id | attempts | avg_score | min_score | max_score 
+---------+----------+-----------+-----------+-----------
+       1 |       19 |      75.6 |        56 |       100
+       2 |       12 |      73.1 |        44 |        99
+       3 |        7 |      71.1 |        50 |        87
+       4 |       13 |      76.2 |        45 |        96
+       5 |        6 |      77.2 |        61 |       100
+       6 |        2 |      76.5 |        70 |        83
+       7 |       14 |      82.0 |        66 |       100
+       8 |       11 |      69.5 |        56 |        83
+       9 |        8 |      74.1 |        48 |        97
+      10 |       10 |      78.2 |        64 |        93
+(10 rows)
+
+  country   | students_cnt 
+------------+--------------
+ Kazakhstan |           44
+ Kyrgyzstan |            7
+ Uzbekistan |            6
+ Russia     |            3
+(4 rows)
+
+ student_id | courses_enrolled 
+------------+------------------
+          1 |                4
+          2 |                4
+          7 |                4
+          8 |                4
+         13 |                4
+         31 |                4
+         32 |                4
+         60 |                4
+          6 |                3
+         11 |                3
+         18 |                3
+         22 |                3
+         24 |                3
+         27 |                3
+         28 |                3
+         30 |                3
+         33 |                3
+         37 |                3
+         43 |                3
+         46 |                3
+         47 |                3
+         48 |                3
+         49 |                3
+         51 |                3
+         52 |                3
+         53 |                3
+         54 |                3
+         55 |                3
+         56 |                3
+(29 rows)
+
